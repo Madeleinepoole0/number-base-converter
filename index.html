@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Number Base Converter</title>
+<style>
+body{font-family:Arial;background:#f3e8ff;padding:30px}
+main{max-width:450px;margin:auto;background:white;padding:25px;border-radius:12px}
+input,select,button{width:100%;padding:12px;margin:8px 0;box-sizing:border-box}
+button{background:#7e22ce;color:white;border:0;cursor:pointer}
+.result{background:#f3e8ff;padding:12px;margin:10px 0;border-radius:6px}
+</style>
+</head>
+<body>
+<main>
+<h1>Number Base Converter</h1>
+<label>Enter a decimal integer</label>
+<input id="number" type="text" placeholder="Example: 255">
+<button id="convert">Convert</button>
+<div class="result" id="binary">Binary: -</div>
+<div class="result" id="octal">Octal: -</div>
+<div class="result" id="hex">Hexadecimal: -</div>
+</main>
+<script>
+const number=document.getElementById("number");
+const binary=document.getElementById("binary");
+const octal=document.getElementById("octal");
+const hex=document.getElementById("hex");
+
+document.getElementById("convert").onclick=()=>{
+const value=number.value.trim();
+if(!/^-?\d+$/.test(value)){
+binary.textContent="Binary: Enter a valid integer.";
+octal.textContent="Octal: -";
+hex.textContent="Hexadecimal: -";
+return;
+}
+try{
+const n=BigInt(value);
+binary.textContent="Binary: "+n.toString(2);
+octal.textContent="Octal: "+n.toString(8);
+hex.textContent="Hexadecimal: "+n.toString(16).toUpperCase();
+}catch(e){
+binary.textContent="Invalid number.";
+}
+};
+</script>
+</main>
+</body>
+</html>
