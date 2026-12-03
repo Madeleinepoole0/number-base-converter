@@ -10,3 +10,5 @@ A simple tool for converting number systems.
 
 ## Purpose
 To make number system conversion easier.
+## Usage
+Enter a number, select its base, and convert it into another number system.
