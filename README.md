@@ -12,3 +12,5 @@ A simple tool for converting number systems.
 To make number system conversion easier.
 ## Usage
 Enter a number, select its base, and convert it into another number system.
+## Example
+Convert decimal number 10 into binary 1010.
