@@ -14,3 +14,5 @@ To make number system conversion easier.
 Enter a number, select its base, and convert it into another number system.
 ## Example
 Convert decimal number 10 into binary 1010.
+## Project Goals
+Simplify conversions between different number systems.
