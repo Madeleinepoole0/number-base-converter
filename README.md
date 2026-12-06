@@ -16,3 +16,6 @@ Enter a number, select its base, and convert it into another number system.
 Convert decimal number 10 into binary 1010.
 ## Project Goals
 Simplify conversions between different number systems.
+## Key Benefits
+- Multiple number systems
+- Convenient number conversion
