@@ -19,3 +19,5 @@ Simplify conversions between different number systems.
 ## Key Benefits
 - Multiple number systems
 - Convenient number conversion
+## Future Improvements
+- Improve input validation for number conversions.
