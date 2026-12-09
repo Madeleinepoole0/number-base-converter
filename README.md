@@ -21,3 +21,5 @@ Simplify conversions between different number systems.
 - Convenient number conversion
 ## Future Improvements
 - Improve input validation for number conversions.
+## Usage Tips
+Ensure the input matches the selected number base.
