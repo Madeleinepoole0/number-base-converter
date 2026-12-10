@@ -23,3 +23,5 @@ Simplify conversions between different number systems.
 - Improve input validation for number conversions.
 ## Usage Tips
 Ensure the input matches the selected number base.
+## Testing Checklist
+- [ ] Verify binary and decimal conversion results.
